@@ -139,7 +139,7 @@ export default function ExperienceBook({
       ref={sectionRef}
       className="relative w-full overflow-hidden rounded-[32px] sm:rounded-[44px] px-5 sm:px-8 md:px-10 py-14 sm:py-16 md:py-20"
       style={{
-        backgroundImage: 'url(/resources/libary-back.avif)',
+        backgroundImage: `url(${import.meta.env.BASE_URL}resources/libary-back.avif)`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',

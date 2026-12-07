@@ -14,7 +14,7 @@ export default function HeroSection() {
       <div
         className="absolute inset-0 z-0"
         style={{
-          backgroundImage: 'url(/resources/3d-anisha.gif)',
+          backgroundImage: `url(${import.meta.env.BASE_URL}resources/3d-anisha.gif)`,
           backgroundSize: 'contain',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',
